@@ -421,8 +421,8 @@
   },
   {
     "path": "scripts/publish_release.py",
-    "bytes": 5172,
-    "sha256": "5062c164388ac8b81f55de79729da01c2c347c91daa8e5b5659693d9e44c0cee"
+    "bytes": 5152,
+    "sha256": "353555015da3f0201ba301dc625e1b71b475fcab6a0167ae588781c830b589d3"
   },
   {
     "path": "scripts/validate_repo.py",
