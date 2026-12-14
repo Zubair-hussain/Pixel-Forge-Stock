@@ -41,8 +41,8 @@
   },
   {
     "path": ".github/workflows/quality.yml",
-    "bytes": 898,
-    "sha256": "7cc9179f16be8f8afa70a6a2131ffe7736cef81d46d6602356d640a3ac0e6a61"
+    "bytes": 907,
+    "sha256": "456611f4531a4231c352c0adc782da0c2a41b942c833004847a9d67c359ee560"
   },
   {
     "path": ".gitignore",
@@ -51,8 +51,8 @@
   },
   {
     "path": "AGENTS.md",
-    "bytes": 1142,
-    "sha256": "48470a99c11fc50f30e881e52d98763ea73b5206b30a035a760f9c5867868c28"
+    "bytes": 1635,
+    "sha256": "114241f592abb687d6b71728934a19436c8fdeb2fff8b9c408ac5fcd6fbd98ac"
   },
   {
     "path": "benchmark_report.py",
@@ -85,9 +85,14 @@
     "sha256": "86fe1e54802d670d24d0e367d542946c5fa001965d3dc72d2d7b74146c2e75f3"
   },
   {
+    "path": "benchmarks/photo_understanding_result.json",
+    "bytes": 956,
+    "sha256": "f76993a926d6a65f8bad46f1d5eb87daf6a7cc97c5c35e23539345569d5f517f"
+  },
+  {
     "path": "benchmarks/README.md",
-    "bytes": 2059,
-    "sha256": "9485a50dad0088d0ff40e188da4956bb2a99a480bed9ed602512c24cc17ede7f"
+    "bytes": 2405,
+    "sha256": "5680f59d12545810a27883d81c3d752cac60fb87c8d63cdd7d83ba7316b3a3af"
   },
   {
     "path": "BENCHMARKS.md",
@@ -391,8 +396,8 @@
   },
   {
     "path": "KAGGLE_OVERVIEW.md",
-    "bytes": 7960,
-    "sha256": "6cbfd8e032d54d70b130e6e3bf2c991cdba6feef3dc31c277e8ef3d9344c1f2f"
+    "bytes": 8291,
+    "sha256": "0aeabd7be785ca0c827f60c2855067bb87dcaeaecb3ea3acbb8f2e514dc53294"
   },
   {
     "path": "Kaggle_Pipeline.ipynb",
@@ -475,14 +480,19 @@
     "sha256": "ef694d9026d57d470bec60c1a65d2ccf60c51d04e8d604a463422763aadee7a1"
   },
   {
+    "path": "scripts/headless_kaggle.py",
+    "bytes": 2863,
+    "sha256": "8a37bf50c020a520412e74c52c494c79ccd1e417dd886e64bf26529f0874cece"
+  },
+  {
     "path": "scripts/publish_release.py",
-    "bytes": 6438,
-    "sha256": "2189524d7ba221662e08754ae8427f254cb8c6d5a89dddc43957352d57f8b75e"
+    "bytes": 6639,
+    "sha256": "555a17fbf3f2ccd43ebd0c2752071adaf8104b130600f6e50e211d8081edbc86"
   },
   {
     "path": "scripts/update_kaggle_presentation.py",
-    "bytes": 2956,
-    "sha256": "f5639b4e590c97b2ab77d4b6e6f1434e3c17e3ba916d72d4860a496f870e6076"
+    "bytes": 2988,
+    "sha256": "9957eb7324379c3bca282759638baf1107b36373a4e74fd86d760e550a299711"
   },
   {
     "path": "scripts/validate_repo.py",
@@ -491,13 +501,18 @@
   },
   {
     "path": "SECURITY.md",
-    "bytes": 1181,
-    "sha256": "3339a56a93af91ca2bc00e9edc4e559ff73ac6775df9dc64b994a3007626de7d"
+    "bytes": 1759,
+    "sha256": "c229a51a6c3a1809c0fff6ba9e48d99bebae12ea3c83c3df4b67d9f5942650d1"
   },
   {
     "path": "tests/test_benchmark_report.py",
     "bytes": 1582,
     "sha256": "335563184784bdec1116e1e49d281f1a84dbbe3cdc7362ed53c5334f38a967a0"
+  },
+  {
+    "path": "tests/test_headless_guard.py",
+    "bytes": 1451,
+    "sha256": "0cf1d33f739323a936e9cd40517a8504de22a78611abdc68395018a30e1cdee3"
   },
   {
     "path": "tests/test_repair.py",
