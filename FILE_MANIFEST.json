@@ -55,6 +55,41 @@
     "sha256": "48470a99c11fc50f30e881e52d98763ea73b5206b30a035a760f9c5867868c28"
   },
   {
+    "path": "benchmark_report.py",
+    "bytes": 2790,
+    "sha256": "8320bf83d3e75e6a072de721c51973f46667aa88da9d9d70df34804c7275d411"
+  },
+  {
+    "path": "benchmark_report_output/benchmark_by_task.csv",
+    "bytes": 354,
+    "sha256": "941adaaad1f778a27f889ade3e6f88fbe58a219d5677184c712f643342f5c1c9"
+  },
+  {
+    "path": "benchmark_report_output/benchmark_chart.png",
+    "bytes": 73321,
+    "sha256": "121c2741dc6ecdd07f8b2db7e4f201bda80350b2e6d9f09a27eb7aaf5588bb06"
+  },
+  {
+    "path": "benchmark_report_output/benchmark_report.json",
+    "bytes": 1112,
+    "sha256": "33f9c8b6a79d29c2d0af086099accf263f874c67588e0c36d57b844678f91bf6"
+  },
+  {
+    "path": "benchmark_report_output/benchmark_summary.csv",
+    "bytes": 391,
+    "sha256": "c4eed0faacef1c598effbc2e60c27eeb230f0889e51ac586f793b1b576fc176f"
+  },
+  {
+    "path": "benchmarks/photo_understanding.py",
+    "bytes": 2877,
+    "sha256": "a805cb834ab99e404e12f40e0945bef2cea01bc7efc484105ec3421e44ab2b38"
+  },
+  {
+    "path": "benchmarks/README.md",
+    "bytes": 1901,
+    "sha256": "84ce4e1fac0859645c76d44be53486ea714142b39beeace9432a0efd0a2afebd"
+  },
+  {
     "path": "BENCHMARKS.md",
     "bytes": 2176,
     "sha256": "977bfd1d3f1da9b81d1010d345f369d73ce7d4ed8771d6d07b7e05ed4f1b2016"
@@ -345,6 +380,21 @@
     "sha256": "94ff19bba9e9c2905a84cd804f27972b59ca3aa86d0fa452d1b5d6505450f538"
   },
   {
+    "path": "Kaggle_Benchmarks.ipynb",
+    "bytes": 9278,
+    "sha256": "0499e9ba56de7c82d5b135e32a9740138d6234502e889beb3b148811a0b2de45"
+  },
+  {
+    "path": "KAGGLE_DISCUSSION.md",
+    "bytes": 2595,
+    "sha256": "40779ce09aa53d3c46e2f44d45d21e15a676fa53c997c62c768b9dd06cadcfa1"
+  },
+  {
+    "path": "KAGGLE_OVERVIEW.md",
+    "bytes": 7846,
+    "sha256": "19a28e482778135ad85d661fc5b9aa64396fffca83fe7d846ce27543fcde1877"
+  },
+  {
     "path": "Kaggle_Pipeline.ipynb",
     "bytes": 8129,
     "sha256": "2b4943632d4c9e6d9183d700b4690f1fc0e456d18aace6ee3fa15e02025569a3"
@@ -426,8 +476,8 @@
   },
   {
     "path": "scripts/publish_release.py",
-    "bytes": 5152,
-    "sha256": "353555015da3f0201ba301dc625e1b71b475fcab6a0167ae588781c830b589d3"
+    "bytes": 5081,
+    "sha256": "1ffba04e460ac506b4b8339b3c4cf4b590d8a9b7a7aa1bad15677fb62cf1820c"
   },
   {
     "path": "scripts/validate_repo.py",
@@ -438,6 +488,11 @@
     "path": "SECURITY.md",
     "bytes": 1181,
     "sha256": "3339a56a93af91ca2bc00e9edc4e559ff73ac6775df9dc64b994a3007626de7d"
+  },
+  {
+    "path": "tests/test_benchmark_report.py",
+    "bytes": 1582,
+    "sha256": "335563184784bdec1116e1e49d281f1a84dbbe3cdc7362ed53c5334f38a967a0"
   },
   {
     "path": "tests/test_repair.py",
