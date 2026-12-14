@@ -7,7 +7,7 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 STAGE = ROOT.parent / 'platform_release'
-DOCS = ['DATASET_CARD.md', 'DATA_DICTIONARY.md', 'RIGHTS.md', 'BENCHMARKS.md', 'CITATION.cff', 'QUALITY.md', 'LICENSE.txt']
+DOCS = ['DATASET_CARD.md', 'DATA_DICTIONARY.md', 'RIGHTS.md', 'BENCHMARKS.md', 'CITATION.cff', 'QUALITY.md', 'LICENSE.txt', 'KAGGLE_OVERVIEW.md', 'KAGGLE_DISCUSSION.md']
 
 def prepare():
     kaggle = STAGE / 'kaggle'
@@ -25,7 +25,7 @@ def prepare():
     original = ROOT.parent / 'kaggle_upload/dataset-metadata.json'
     meta = json.loads(original.read_text())
     meta.update(isPrivate=True, image='dataset-cover.png', keywords=['computer vision', 'deep learning'], expectedUpdateFrequency='never', userSpecifiedSources='scikit-image example photographs: https://scikit-image.org/docs/stable/api/skimage.data.html\nSource: https://github.com/Zubair-hussain/Pixel-Forge-Stock')
-    meta['description'] = (ROOT / 'README.md').read_text(encoding='utf-8') + '\n\n' + (ROOT / 'DATASET_CARD.md').read_text(encoding='utf-8') + '\n\n' + (ROOT / 'RIGHTS.md').read_text(encoding='utf-8')
+    meta['description'] = (ROOT / 'KAGGLE_OVERVIEW.md').read_text(encoding='utf-8')
     (kaggle / 'dataset-metadata.json').write_text(json.dumps(meta, indent=2), encoding='utf-8')
     for kind in ['dataset', 'model']:
         folder = STAGE / 'huggingface' / kind
