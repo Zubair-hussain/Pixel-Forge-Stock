@@ -6,7 +6,7 @@ Use Kaggle_Benchmarks.ipynb and benchmark_report.py for PSNR, noise MSE, per-tas
 
 ## Native Kaggle Benchmarks: photo understanding
 
-photo_understanding.py defines `pixelforge-photo-understanding`, a separate vision-language task attached to the same dataset. It asks a candidate multimodal model to recognize the two held-out source scenes (photographer or deep-space field). It returns correct predictions out of two. No candidate model score is claimed until an actual run completes.
+photo_understanding.py defines `pixelforge-photo-understanding`, a separate vision-language task attached to the same dataset. It asks a candidate multimodal model to recognize the two held-out source scenes (photographer or deep-space field). It returns the fraction correct (correct predictions divided by two), between 0 and 1. No candidate model score is claimed until an actual run completes. Version 2 uses an explicit scalar so the platform does not confuse a two-number tuple with a confidence interval.
 
 This measures image understanding, **not** image generation, restoration PSNR, PixelDDPM accuracy or parity with Nano Banana. Two fixed examples are only a diagnostic; they do not support general vision-quality claims. Training metadata is used to load and hash-check the images; only the question and photograph are sent to the candidate. All examples and labels are public, so contamination and memorization are possible.
 
