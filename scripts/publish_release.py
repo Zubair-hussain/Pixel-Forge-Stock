@@ -24,7 +24,7 @@ def prepare():
                 z.write(p, p.relative_to(ROOT))
     original = ROOT.parent / 'kaggle_upload/dataset-metadata.json'
     meta = json.loads(original.read_text())
-    meta.update(isPrivate=True, image='dataset-cover.png', keywords=['computer vision', 'image processing', 'deep learning'], expectedUpdateFrequency='never', userSpecifiedSources='scikit-image example photographs: https://scikit-image.org/docs/stable/api/skimage.data.html\nSource: https://github.com/Zubair-hussain/Pixel-Forge-Stock')
+    meta.update(isPrivate=True, image='dataset-cover.png', keywords=['computer vision', 'deep learning'], expectedUpdateFrequency='never', userSpecifiedSources='scikit-image example photographs: https://scikit-image.org/docs/stable/api/skimage.data.html\nSource: https://github.com/Zubair-hussain/Pixel-Forge-Stock')
     meta['description'] = (ROOT / 'README.md').read_text(encoding='utf-8') + '\n\n' + (ROOT / 'DATASET_CARD.md').read_text(encoding='utf-8') + '\n\n' + (ROOT / 'RIGHTS.md').read_text(encoding='utf-8')
     (kaggle / 'dataset-metadata.json').write_text(json.dumps(meta, indent=2), encoding='utf-8')
     for kind in ['dataset', 'model']:
