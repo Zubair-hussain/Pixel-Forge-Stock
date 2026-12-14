@@ -60,6 +60,8 @@ Raw evidence: historical_cpu_metrics.json, historical_cpu_training.json, BENCHMA
 
 A separate [native Kaggle benchmark task](https://www.kaggle.com/benchmarks/tasks/zubairhussain786/pixelforge-photo-understanding) uses the two held-out photos to test a candidate vision-language model's scene recognition. It scores the fraction correct over two examples, between 0 and 1. This is a tiny diagnostic, not the diffusion generator's image quality, and no score is claimed before a model run completes. Its source, author, citation and method are documented in benchmarks/README.md. This task is distinct from the historical PSNR/MSE report above.
 
+Verified version-2 result: **gemini-3.8-flash scored 1.0, or 2 correct labels out of 2 source photos**, in Kaggle run 9864895. This tiny, public, fixed-example diagnostic is not evidence of general accuracy, diffusion-model quality or Nano Banana parity. The platform result is retained in native_photo_understanding_result.json.
+
 ## Dataset files and provenance
 
 rows.csv and rows.jsonl contain scene IDs, captions, creators, providers, source/landing URLs, source rights declarations, dimensions, original/pixel SHA-256 hashes, shard paths, instructions and per-asset metadata. tasks.jsonl has one instruction pair per row. DATA_DICTIONARY.md defines every field. shard-00000.zip contains the images and its manifest.
