@@ -15,6 +15,11 @@ def prepare():
     for p in (ROOT / 'dataset/sample').iterdir():
         if p.is_file(): shutil.copy2(p, kaggle / p.name)
     for name in ['README.md', *DOCS]: shutil.copy2(ROOT / name, kaggle / name)
+    for name in ['Kaggle_Benchmarks.ipynb', 'benchmark_report.py']:
+        shutil.copy2(ROOT / name, kaggle / name)
+    for name in ['benchmark_summary.csv', 'benchmark_by_task.csv', 'benchmark_report.json', 'benchmark_chart.png']:
+        shutil.copy2(ROOT / 'benchmark_report_output' / name, kaggle / name)
+    shutil.copy2(ROOT / 'benchmarks/photo_understanding.py', kaggle / 'photo_understanding.py')
     shutil.copy2(ROOT / 'evaluation_smoke/metrics.json', kaggle / 'historical_cpu_metrics.json')
     shutil.copy2(ROOT / 'model_smoke.pt.json', kaggle / 'historical_cpu_training.json')
     shutil.copy2(ROOT / 'docs/assets/thumbnail.png', kaggle / 'dataset-cover.png')
@@ -26,6 +31,12 @@ def prepare():
     meta = json.loads(original.read_text())
     meta.update(isPrivate=True, image='dataset-cover.png', keywords=['computer vision', 'deep learning'], expectedUpdateFrequency='never', userSpecifiedSources='scikit-image example photographs: https://scikit-image.org/docs/stable/api/skimage.data.html\nSource: https://github.com/Zubair-hussain/Pixel-Forge-Stock')
     meta['description'] = (ROOT / 'KAGGLE_OVERVIEW.md').read_text(encoding='utf-8')
+    descriptions = {
+        'benchmark_summary.csv': {'measurement': 'Recorded metric name.', 'value': 'Measured historical CPU result.', 'unit': 'PSNR in dB or mean squared error.', 'preferred_direction': 'Whether larger or smaller is preferred.', 'evidence_scope': 'Historical CPU smoke run, not a new GPU result.'},
+        'benchmark_by_task.csv': {'task': 'Instruction task type.', 'noise_mse': 'Historical held-out noise-prediction MSE; not accuracy.', 'preferred_direction': 'Smaller noise MSE is preferred.', 'evidence_scope': 'Historical CPU smoke run, not a new GPU result.'},
+    }
+    for filename, fields in descriptions.items():
+        meta['resources'].append({'path': filename, 'description': 'Historical benchmark report; see BENCHMARKS.md for test coverage and limits.', 'schema': {'fields': [{'name': key, 'type': 'number' if key in ['value', 'noise_mse'] else 'string', 'description': value} for key, value in fields.items()]}})
     (kaggle / 'dataset-metadata.json').write_text(json.dumps(meta, indent=2), encoding='utf-8')
     for kind in ['dataset', 'model']:
         folder = STAGE / 'huggingface' / kind
