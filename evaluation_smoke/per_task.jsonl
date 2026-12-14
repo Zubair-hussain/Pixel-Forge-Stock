@@ -1,0 +1,6 @@
+{"scene_id": "c91d3f10147b712aa3d782ac", "task": "text_to_image", "noise_mse": 0.3806518018245697}
+{"scene_id": "c91d3f10147b712aa3d782ac", "task": "refinement", "noise_mse": 0.36204758286476135, "sample_psnr_db": 10.231320243937017, "bicubic_input_psnr_db": 28.758424549062518}
+{"scene_id": "c91d3f10147b712aa3d782ac", "task": "super_resolution", "noise_mse": 0.5544958710670471, "sample_psnr_db": 10.135216373425063, "bicubic_input_psnr_db": 53.121656284312195}
+{"scene_id": "930ceea193eec7af83c80168", "task": "text_to_image", "noise_mse": 0.5049384832382202}
+{"scene_id": "930ceea193eec7af83c80168", "task": "refinement", "noise_mse": 0.3325403928756714, "sample_psnr_db": 6.907820228449887, "bicubic_input_psnr_db": 28.6609633288937}
+{"scene_id": "930ceea193eec7af83c80168", "task": "super_resolution", "noise_mse": 0.49950194358825684, "sample_psnr_db": 6.847258773216122, "bicubic_input_psnr_db": 53.081690461518036}

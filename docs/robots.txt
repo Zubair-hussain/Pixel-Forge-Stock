@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zubair-hussain.github.io/Pixel-Forge-Stock/sitemap.xml

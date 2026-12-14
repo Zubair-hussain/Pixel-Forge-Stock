@@ -1,0 +1,19 @@
+name: PR title convention
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+permissions:
+  contents: read
+jobs:
+  title:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check Conventional Commit title
+        env:
+          PR_TITLE: ${{ github.event.pull_request.title }}
+        run: |
+          python - <<'PY'
+          import os, re
+          title = os.environ['PR_TITLE']
+          assert len(title) <= 100 and re.match(r'^(feat|fix|docs|test|ci|chore|security)(\([\w.-]+\))?!?: .+', title), 'Use a Conventional Commit title of at most 100 characters'
+          PY
