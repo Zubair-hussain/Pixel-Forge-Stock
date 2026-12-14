@@ -41,7 +41,7 @@ def load_test_photos(root):
 
 
 @kbench.task(name='pixelforge-photo-understanding', description='Recognize two held-out photographic scenes; distinct from PixelDDPM restoration quality.')
-def photo_understanding(llm) -> tuple[int, int]:
+def photo_understanding(llm) -> float:
     """Author: Syed Zubair Hussain Shah. Two-example diagnostic, not a general vision benchmark."""
     samples = load_test_photos('/kaggle/input')
     passed = 0
@@ -58,7 +58,7 @@ def photo_understanding(llm) -> tuple[int, int]:
                 )
             answer = str(response).strip().lower().strip('` .\n').replace('-', '_')
             passed += int(answer == expected)
-    return passed, len(samples)
+    return passed / len(samples)
 
 
 if __name__ == '__main__':
