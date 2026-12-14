@@ -1,0 +1,79 @@
+{
+  "device": "cpu",
+  "parameters": 415395,
+  "history": [
+    {
+      "epoch": 1,
+      "steps": 3,
+      "train_noise_mse": 1.09087073802948,
+      "validation_noise_mse_subset": 0.9879031777381897
+    },
+    {
+      "epoch": 2,
+      "steps": 6,
+      "train_noise_mse": 0.9867033958435059,
+      "validation_noise_mse_subset": 0.9388667345046997
+    },
+    {
+      "epoch": 3,
+      "steps": 9,
+      "train_noise_mse": 0.9177095492680868,
+      "validation_noise_mse_subset": 0.8673466444015503
+    },
+    {
+      "epoch": 4,
+      "steps": 12,
+      "train_noise_mse": 0.8635157744089762,
+      "validation_noise_mse_subset": 0.8264225721359253
+    },
+    {
+      "epoch": 5,
+      "steps": 15,
+      "train_noise_mse": 0.816780666510264,
+      "validation_noise_mse_subset": 0.7194507122039795
+    },
+    {
+      "epoch": 6,
+      "steps": 18,
+      "train_noise_mse": 0.7517990469932556,
+      "validation_noise_mse_subset": 0.6276471018791199
+    },
+    {
+      "epoch": 7,
+      "steps": 21,
+      "train_noise_mse": 0.6715020934740702,
+      "validation_noise_mse_subset": 0.5948614478111267
+    },
+    {
+      "epoch": 8,
+      "steps": 24,
+      "train_noise_mse": 0.6770411332448324,
+      "validation_noise_mse_subset": 0.6297547817230225
+    },
+    {
+      "epoch": 9,
+      "steps": 27,
+      "train_noise_mse": 0.5568887988726298,
+      "validation_noise_mse_subset": 0.5553696155548096
+    },
+    {
+      "epoch": 10,
+      "steps": 30,
+      "train_noise_mse": 0.5160639584064484,
+      "validation_noise_mse_subset": 0.4221442937850952
+    },
+    {
+      "epoch": 11,
+      "steps": 33,
+      "train_noise_mse": 0.4438247283299764,
+      "validation_noise_mse_subset": 0.43839356303215027
+    },
+    {
+      "epoch": 12,
+      "steps": 36,
+      "train_noise_mse": 0.42582547664642334,
+      "validation_noise_mse_subset": 0.3720957934856415
+    }
+  ],
+  "note": "Noise prediction loss is not image quality or accuracy."
+}
