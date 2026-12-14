@@ -26,7 +26,7 @@ Captions are short manually assigned descriptions. Targets are photographic crop
 
 ## Code: run, inspect and reproduce
 
-- [Benchmark report notebook](https://www.kaggle.com/code/zubairhussain786/pixelforge-stock15-benchmark-report): tables, charts, per-task results and downloadable report files. CPU-only; no training needed.
+- [Benchmark report notebook](https://www.kaggle.com/code/zubairhussain786/pixelforge-stock15-benchmarks-and-dataset-guide): tables, charts, per-task results and downloadable report files. CPU-only; no training needed.
 - [GPU training notebook](https://www.kaggle.com/code/zubairhussain786/pixelforge-stock15-gpu-training): validate the dataset, train, evaluate and export. Requires a GPU. A queued run is not evidence of completed training.
 - [Source and commands](https://github.com/Zubair-hussain/Pixel-Forge-Stock): PyTorch train/evaluate/export scripts and a recovery loader for Kaggle-unpacked shards.
 
@@ -58,7 +58,7 @@ Raw evidence: historical_cpu_metrics.json, historical_cpu_training.json, BENCHMA
 
 ### Separate native benchmark: photo understanding
 
-A separate `pixelforge-photo-understanding` task uses the two held-out photos to test a candidate vision-language model's scene recognition. It returns correct labels out of two examples. This is a tiny diagnostic, not the diffusion generator's image quality, and no score is claimed before a model run completes. Its source, author, citation and method are documented in benchmarks/README.md. This task is distinct from the historical PSNR/MSE report above.
+A separate [native Kaggle benchmark task](https://www.kaggle.com/benchmarks/tasks/zubairhussain786/pixelforge-photo-understanding) uses the two held-out photos to test a candidate vision-language model's scene recognition. It scores the fraction correct over two examples, between 0 and 1. This is a tiny diagnostic, not the diffusion generator's image quality, and no score is claimed before a model run completes. Its source, author, citation and method are documented in benchmarks/README.md. This task is distinct from the historical PSNR/MSE report above.
 
 ## Dataset files and provenance
 
