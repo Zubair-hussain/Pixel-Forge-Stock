@@ -30,6 +30,11 @@
     "sha256": "f0f5393b0674af5153b7d159b217681da555d665b84fb576583c5c69a436ec43"
   },
   {
+    "path": ".github/workflows/commit-policy.yml",
+    "bytes": 1384,
+    "sha256": "b1b00a7161f6f150fc3de979247a9d7a4d8415a713ab0df3811cc3107048398f"
+  },
+  {
     "path": ".github/workflows/pr-title.yml",
     "bytes": 597,
     "sha256": "937b50325d14a7869c07626239efb813635e24f954abba336d6800338523c790"
@@ -61,8 +66,8 @@
   },
   {
     "path": "CONTRIBUTING.md",
-    "bytes": 2217,
-    "sha256": "b2f5bcbfba09a1a0eeb58eaa4c3ca60b04aa1e6cba853fd29c5c4347f7177e09"
+    "bytes": 2243,
+    "sha256": "5665720a5fc6ba5f6e69e7296bf6e3a90e62ff836985f30c08f775fcf7c7dd86"
   },
   {
     "path": "DATA_DICTIONARY.md",
