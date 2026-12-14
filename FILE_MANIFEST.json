@@ -50,6 +50,11 @@
     "sha256": "3dcdc33935888f6e2d992a187c527ee7fa2b70a01f6e004c18f3cbc7a5659d30"
   },
   {
+    "path": "AGENTS.md",
+    "bytes": 1142,
+    "sha256": "48470a99c11fc50f30e881e52d98763ea73b5206b30a035a760f9c5867868c28"
+  },
+  {
     "path": "BENCHMARKS.md",
     "bytes": 2176,
     "sha256": "977bfd1d3f1da9b81d1010d345f369d73ce7d4ed8771d6d07b7e05ed4f1b2016"
