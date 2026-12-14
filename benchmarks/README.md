@@ -10,6 +10,8 @@ photo_understanding.py defines `pixelforge-photo-understanding`, a separate visi
 
 This measures image understanding, **not** image generation, restoration PSNR, PixelDDPM accuracy or parity with Nano Banana. Two fixed examples are only a diagnostic; they do not support general vision-quality claims. Training metadata is used to load and hash-check the images; only the question and photograph are sent to the candidate. All examples and labels are public, so contamination and memorization are possible.
 
+Verified version-2 result: Kaggle run **9864895**, candidate **gemini-3.8-flash**, scalar result **1.0** (two correct labels out of two photos). This is an actual completed platform run. Evidence: photo_understanding_result.json. The two-example score must never be advertised as the PixelDDPM generator's accuracy or general model performance.
+
 Author: Syed Zubair Hussain Shah. Sources and photographer credits: dataset rows and scikit-image documentation. Code: MIT; image source declarations are item-specific. DOI: not assigned. Dataset refresh: never/static sample.
 
 ```bash
