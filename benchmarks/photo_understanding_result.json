@@ -1,0 +1,27 @@
+{
+  "task": "pixelforge-photo-understanding",
+  "version": 2,
+  "author": "Syed Zubair Hussain Shah",
+  "dataset": "zubairhussain786/pixelforge-stock15-sample-training",
+  "task_url": "https://www.kaggle.com/benchmarks/tasks/zubairhussain786/pixelforge-photo-understanding/2",
+  "sample_count": 2,
+  "score_definition": "Fraction of two held-out source scenes correctly labeled; not image generation or restoration quality.",
+  "limitations": "Two public fixed examples; no general vision performance claim.",
+  "runs": [
+    {
+      "taskSlug": {
+        "ownerSlug": "zubairhussain786",
+        "taskSlug": "pixelforge-photo-understanding",
+        "versionNumber": 2
+      },
+      "modelVersionSlug": "gemini-3.8-flash",
+      "id": 9864895,
+      "state": "BENCHMARK_TASK_RUN_STATE_COMPLETED",
+      "startTime": "2026-12-14T19:59:56.353Z",
+      "endTime": "2026-12-14T20:00:03.672Z",
+      "result": {
+        "numericResult": 1
+      }
+    }
+  ]
+}
