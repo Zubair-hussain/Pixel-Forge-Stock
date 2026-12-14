@@ -20,6 +20,8 @@ def prepare():
     for name in ['benchmark_summary.csv', 'benchmark_by_task.csv', 'benchmark_report.json', 'benchmark_chart.png']:
         shutil.copy2(ROOT / 'benchmark_report_output' / name, kaggle / name)
     shutil.copy2(ROOT / 'benchmarks/photo_understanding.py', kaggle / 'photo_understanding.py')
+    shutil.copy2(ROOT / 'benchmarks/photo_understanding_result.json', kaggle / 'native_photo_understanding_result.json')
+    shutil.copy2(ROOT / 'benchmarks/README.md', kaggle / 'NATIVE_BENCHMARK.md')
     shutil.copy2(ROOT / 'evaluation_smoke/metrics.json', kaggle / 'historical_cpu_metrics.json')
     shutil.copy2(ROOT / 'model_smoke.pt.json', kaggle / 'historical_cpu_training.json')
     shutil.copy2(ROOT / 'docs/assets/thumbnail.png', kaggle / 'dataset-cover.png')
