@@ -1,0 +1,13 @@
+{
+  "architecture": "PixelDDPM",
+  "resolution": 64,
+  "diffusion_steps": 200,
+  "parameters": 415395,
+  "vocab_size": 2048,
+  "tokenizer": "BLAKE2b word hashing",
+  "library": "custom PyTorch",
+  "author": "Syed Zubair Hussain Shah",
+  "training_scope": "smoke",
+  "dataset_id": "zubairH123/PixelForge-Stock15-Smoke",
+  "dataset_photo_count": 9
+}
