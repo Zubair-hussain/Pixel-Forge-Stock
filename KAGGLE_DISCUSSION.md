@@ -2,7 +2,7 @@
 
 Welcome to PixelForge Stock-15. I am **Syed Zubair Hussain Shah**, the dataset curator and model project author. This is an independent research sample for people who enjoy inspecting the evidence behind image generation and refinement.
 
-**Start here:** [dataset](https://www.kaggle.com/datasets/zubairhussain786/pixelforge-stock15-sample-training) | [benchmark notebook](https://www.kaggle.com/code/zubairhussain786/pixelforge-stock15-benchmark-report) | [training notebook](https://www.kaggle.com/code/zubairhussain786/pixelforge-stock15-gpu-training) | [source](https://github.com/Zubair-hussain/Pixel-Forge-Stock)
+**Start here:** [dataset](https://www.kaggle.com/datasets/zubairhussain786/pixelforge-stock15-sample-training) | [benchmark notebook](https://www.kaggle.com/code/zubairhussain786/pixelforge-stock15-benchmarks-and-dataset-guide) | [training notebook](https://www.kaggle.com/code/zubairhussain786/pixelforge-stock15-gpu-training) | [source](https://github.com/Zubair-hussain/Pixel-Forge-Stock)
 
 ## The honest starting point
 
