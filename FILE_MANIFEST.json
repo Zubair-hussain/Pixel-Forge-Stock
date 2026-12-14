@@ -420,6 +420,11 @@
     "sha256": "ef694d9026d57d470bec60c1a65d2ccf60c51d04e8d604a463422763aadee7a1"
   },
   {
+    "path": "scripts/publish_release.py",
+    "bytes": 5172,
+    "sha256": "5062c164388ac8b81f55de79729da01c2c347c91daa8e5b5659693d9e44c0cee"
+  },
+  {
     "path": "scripts/validate_repo.py",
     "bytes": 2772,
     "sha256": "b3821c2582fc2dbadbddf36b294d1ffcb6c10d6ea1318261d1226bc0c5775619"
