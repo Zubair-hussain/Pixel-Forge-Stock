@@ -1,5 +1,7 @@
 """Apply staged dataset documentation and native benchmark provenance."""
 from pathlib import Path
+from headless_kaggle import install_guard
+install_guard()
 from google.protobuf.field_mask_pb2 import FieldMask
 from kaggle import api
 from kagglesdk.benchmarks.types.benchmark_tasks_api_service import (
@@ -17,7 +19,7 @@ request.slug = ApiBenchmarkTaskSlug()
 request.slug.owner_slug = 'zubairhussain786'
 request.slug.task_slug = 'pixelforge-photo-understanding'
 request.description = (ROOT / 'benchmarks/README.md').read_text(encoding='utf-8')
-request.description += '\n\n## Dataset and code\n\nDataset: https://www.kaggle.com/datasets/zubairhussain786/pixelforge-stock15-sample-training . Restoration report: https://www.kaggle.com/code/zubairhussain786/pixelforge-stock15-benchmarks-and-dataset-guide . No vision-language candidate accuracy is claimed until a run completes. Do not label the historical restoration PSNR as this task\'s accuracy.\n'
+request.description += '\n\n## Dataset and code\n\nDataset: https://www.kaggle.com/datasets/zubairhussain786/pixelforge-stock15-sample-training . Restoration report: https://www.kaggle.com/code/zubairhussain786/pixelforge-stock15-benchmarks-and-dataset-guide . The measured two-photo classification result is documented above; it does not measure PixelDDPM restoration quality.\n'
 request.tags = ['computer vision', 'deep learning']
 request.provenance_sources = 'Author: Syed Zubair Hussain Shah. Source images: scikit-image camera and hubble_deep_field, two held-out source scenes from PixelForge Stock15 sample. Scene hashes and source terms are in dataset rows. Source code: https://github.com/Zubair-hussain/Pixel-Forge-Stock . DOI not assigned.'
 request.citations = []
