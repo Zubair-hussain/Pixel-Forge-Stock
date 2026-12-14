@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Cite the specific commit and credit the photographers in rows.jsonl."
+title: "PixelForge Stock-15: Photography Sample and Diffusion Research Pipeline"
+type: dataset
+authors:
+  - family-names: "Shah"
+    given-names: "Syed Zubair Hussain"
+repository-code: "https://github.com/Zubair-hussain/Pixel-Forge-Stock"
+url: "https://zubair-hussain.github.io/Pixel-Forge-Stock/"
+keywords:
+  - photography dataset
+  - image restoration
+  - super resolution
+  - conditional diffusion
