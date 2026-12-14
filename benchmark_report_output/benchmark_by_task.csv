@@ -1,0 +1,4 @@
+task,noise_mse,preferred_direction,evidence_scope
+text_to_image,0.44279514253139496,lower,historical bundled CPU smoke run; not a new Kaggle GPU result
+refinement,0.34729398787021637,lower,historical bundled CPU smoke run; not a new Kaggle GPU result
+super_resolution,0.526998907327652,lower,historical bundled CPU smoke run; not a new Kaggle GPU result
