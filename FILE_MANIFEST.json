@@ -6,8 +6,8 @@
   },
   {
     "path": ".githooks/commit-msg",
-    "bytes": 352,
-    "sha256": "60217a4e1c323d65c1cf960f5fbd0a75c753242323113a9911cbd202d503db21"
+    "bytes": 607,
+    "sha256": "7986ce790de8ac200cb63f956394c79e8dd646ac5c5e010f5b03a55e5d0839f8"
   },
   {
     "path": ".github/CODEOWNERS",
@@ -61,8 +61,8 @@
   },
   {
     "path": "CONTRIBUTING.md",
-    "bytes": 1798,
-    "sha256": "af7b2b2a7def31448fdc8854ceab1e85e48559f38ce6662c76824470b00ed3a8"
+    "bytes": 2217,
+    "sha256": "b2f5bcbfba09a1a0eeb58eaa4c3ca60b04aa1e6cba853fd29c5c4347f7177e09"
   },
   {
     "path": "DATA_DICTIONARY.md",
