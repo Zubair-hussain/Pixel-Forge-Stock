@@ -1,0 +1,27 @@
+{
+  "unique_photo_rows": 9,
+  "image_assets": 36,
+  "task_rows": 27,
+  "split_counts": {
+    "train": 6,
+    "validation": 1,
+    "test": 2
+  },
+  "task_counts": {
+    "text_to_image": 9,
+    "refinement": 9,
+    "super_resolution": 9
+  },
+  "category_counts": {
+    "animals": 1,
+    "food": 1,
+    "aerospace": 2,
+    "nature": 2,
+    "architecture": 1,
+    "people": 1,
+    "astronomy": 1
+  },
+  "compressed_shard_bytes": 6088989,
+  "target_15gb_met": false,
+  "checks": "CRC, exact ID uniqueness, image decoding, source hash, provenance presence, task references passed. No human or near-duplicate audit."
+}
