@@ -1,0 +1,4 @@
+measurement,value,unit,preferred_direction,evidence_scope
+model_restoration_psnr,8.530403904757023,dB,higher,historical bundled CPU smoke run; not a new Kaggle GPU result
+bicubic_input_psnr,40.90568365594661,dB,higher,historical bundled CPU smoke run; not a new Kaggle GPU result
+held_out_noise_mse,0.43902934590975445,MSE,lower,historical bundled CPU smoke run; not a new Kaggle GPU result
