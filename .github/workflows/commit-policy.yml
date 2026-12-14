@@ -1,0 +1,33 @@
+name: Single-file commit policy
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  single-file:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
+      - name: Validate every proposed commit
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+          HEAD: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          python - <<'PY'
+          import os, re, subprocess
+          def git(*args):
+              return subprocess.check_output(['git', *args]).decode().strip()
+          base, head = os.environ['BASE'], os.environ['HEAD']
+          revision = head if not base.strip('0') else base + '..' + head
+          commits = git('rev-list', revision).splitlines()
+          for commit in commits:
+              files = git('diff-tree', '--root', '--no-commit-id', '--name-only', '-r', commit).splitlines()
+              assert len(files) == 1, f'{commit} changes {len(files)} files; exactly one required'
+              title = git('show', '-s', '--format=%s', commit)
+              assert len(title) <= 100 and re.match(r'^(feat|fix|docs|test|ci|chore|security)(\([\w.-]+\))?!?: .+', title), title
+          print(f'Validated {len(commits)} single-file commits')
+          PY
