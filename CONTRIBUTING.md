@@ -1,0 +1,19 @@
+# Contributing
+
+Create a branch and open a pull request. Explain the user-visible change, validation, provenance effects and benchmark impact. Update documentation when behavior changes.
+
+Use Conventional Commit messages: `feat: add feature`, `fix: repair loader`, `docs: clarify rights`, `test: cover recovery`, `ci: update checks`, `chore: maintain dependencies`, or `security: harden downloads`. Keep the first line at most 100 characters and describe the actual change. The PR title follows the same convention; squash merges use that title. Local commit-message checks are provided in `.githooks/commit-msg`; enable them with `git config core.hooksPath .githooks`.
+
+Main requires a PR, one approval, resolved conversations, the `validate` and `security` checks, and a linear history. New pushes dismiss stale approvals. Force pushes and branch deletion are blocked. The repository administrator has a documented emergency bypass; solo-owner changes may need that bypass because GitHub does not allow self-approval. Checks still should pass. Signed commits are encouraged; mandatory signing is not enabled without an established signing setup.
+
+Do not commit secrets, runtime environments or third-party material without documented source terms. Included sample data and historical smoke artifacts are intentionally versioned for reproducibility. Keep generated acquisition runs out of source control unless they are reviewed release artifacts.
+
+Before a PR, run:
+
+```bash
+pip install -r requirements.txt
+python scripts/validate_repo.py
+python -m unittest discover -s tests
+```
+
+For benchmarks record data scope, device, seed, optimization steps, resolution, test coverage and the bicubic baseline. Do not call training loss "accuracy", invent a quality score, or describe the sample as 15 GB.
